@@ -1,3 +1,3 @@
 Welcome to the Bank-Marketing wiki!
 
-![AgeGroup](https://drive.google.com/file/d/1xGso6fGXbKLHWeLswSDd6ZvIwIKdzupe/view?usp=sharing)
+![Screenshot 2022-06-23 132409](https://user-images.githubusercontent.com/96038598/175359594-ebcbe55d-c391-4441-9445-c4ca4f4713cc.png)
